@@ -1,8 +1,8 @@
 defmodule Geofox.MixProject do
   use Mix.Project
 
-  @source_url "https://codeberg.org/kristoffn/geofox_ex"
-  @version "1.0.0"
+  @source_url "https://github.com/kristoffn/geofox_ex"
+  @version "1.0.1"
 
   def project do
     [
